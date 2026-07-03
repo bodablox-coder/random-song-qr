@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Song QR</title>
+</head>
+<body>
+  <p>جاري اختيار أغنية...</p>
+
+  <script>
+    const songs = [
+      "https://youtu.be/rRzvYOvfCp0?si=1UIFJATZAdO08o5Q",
+      "https://youtu.be/g7Zw5x6GKlE?si=fmjrwWCeouElENdV",
+      "https://youtu.be/u7MxCuYPQT4?si=h72eKpH3vfX781bB",
+      "https://youtu.be/kwV6viNd0mE?si=vyTFdEX7qVNYxB8y",
+      "https://youtu.be/0i6mRThBxi0?si=EYJxEW-3HhGTBWfG"
+    ];
+
+    const randomSong = songs[Math.floor(Math.random() * songs.length)];
+    window.location.href = randomSong;
+  </script>
+</body>
+</html>
